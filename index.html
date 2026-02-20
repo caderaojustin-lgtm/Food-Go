@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Food-GO | Home</title>
+  <style>
+    body { font-family: Arial; margin: 0; background: #f4f4f4; }
+    .top { background: #ff6b35; color: white; padding: 15px; }
+    .nav a { color: white; text-decoration: none; margin-right: 12px; font-weight: bold; }
+    .box { background: white; margin: 15px; padding: 15px; border-radius: 8px; }
+    .btn { background: #ff6b35; color: white; border: none; padding: 10px 12px; border-radius: 6px; cursor: pointer; }
+    .row { display: flex; gap: 10px; flex-wrap: wrap; }
+    .small { padding: 10px; border: 1px solid #ddd; border-radius: 8px; background: #fff; width: 180px; }
+    input { width: 100%; padding: 10px; margin-top: 8px; }
+  </style>
+</head>
+<body>
+
+<div class="top">
+  <h2>Food-GO</h2>
+  <div class="nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="app.html">App Info</a>
+    <a href="marketing.html">Marketing</a>
+    <a href="guide.html">User Guide</a>
+  </div>
+</div>
+
+<div class="box">
+  <h3>Delivery or Pickup</h3>
+  <button class="btn">Delivery</button>
+  <button class="btn">Pickup</button>
+
+  <p><b>Search</b></p>
+  <input type="text" placeholder="Search restaurants or food...">
+</div>
+
+<div class="box">
+  <h3>Type of Cuisine</h3>
+  <div class="row">
+    <div class="small">All Cuisine</div>
+    <div class="small">Korean</div>
+    <div class="small">Chinese</div>
+    <div class="small">Japanese</div>
+    <div class="small">Desserts</div>
+  </div>
+</div>
+
+<div class="box">
+  <h3>Suggested Restaurants</h3>
+  <div class="row">
+    <div class="small">
+        <img src="images/Mcdonalds.jpg" width="100%" style="border-radius:6px;">
+      <br><b>McDonald's</b><br><br>
+      <a href="menu.html">View Menu</a>
+    </div>
+    <div class="small">
+        <img src="images/Ramen.jpg" width="100%" style="border-radius:6px;">
+      <b>Kyushu Ramen</b><br><br>
+      <a href="menu.html">View Menu</a>
+    </div>
+  </div>
+</div>
+
+<div class="box">
+  <h3>Restaurant Nearby</h3>
+  <div class="row">
+    <div class="small">
+        <img src="images/BBQ.jpg" width="100%" style="border-radius:6px;">
+        <b>Local BBQ</b><br><br><a href="menu.html">View Menu</a></div>
+    <div class="small">
+        <img src="images/pizza.jpg" width="100%" style="border-radius:6px;">
+        <b>Pizza Place</b><br><br><a href="menu.html">View Menu</a></div>
+  </div>
+</div>
+
+</body>
+</html>
